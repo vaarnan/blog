@@ -1168,28 +1168,39 @@ I think So-Young's talk was a fitting conclusion to today's session about "Trigg
 ## Simplicity, Pseudorandomness and Technology
 
 <center>
-   <a href="https://github.com/vellvisher">github</a> · <a href="https://twitter.com/vaarnan">twitter</a> · <a href="https://linkedin.com/in/vaarnan">linkedin</a>
-</center>
-<br>
-<center>
-  <a href='http://passport.dance/'>
-    <img alt='Passport.Dance' width="40" height="40" src='https://passport.dance/apple-touch-icon.png'/>
-  </a><a href='https://wcs.london'>
-    <img alt='West Coast Swing London' width="40" height="40" src='https://wcs.london/apple-touch-icon.png'/>
-  </a><a href='https://intervalflow.com/'>
-    <img alt='Interval Flow' width="40" height="40" src='https://intervalflow.com/favicon.ico'/>
-  </a>
-</center>
-<br>
-<center>
-  <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg">
+  <svg width="150" height="150" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Photo of Vaarnan Drolia">
     <clipPath id="circleView">
       <circle cx="75" cy="75" r="75" />
     </clipPath>
     <image href="https://vaarnan.com/img/profile-20240727.webp" width="150" height="150" clip-path="url(#circleView)" />
   </svg>
 </center>
+
+<center>Hello 👋 I am <strong>Vaarnan</strong>. I build software to help humans.</center>
+
+<center>Ex-Google Staff Engineer and Manager, now founder of <a href="https://tegyaan.com">Tegyaan Labs</a> in London. Full bio at <a href="https://vaarnan.com">vaarnan.com</a>.</center>
+
 <br>
-<center>Hello 👋 I am <strong>Vaarnan</strong>. I build software to help humans. See <a href="https://vaarnan.com">vaarnan.com</a> for a full bio.</center>
+
+<center>
+<a href="https://mytab.uk/" title="MyTab"><svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MyTab"><clipPath id="c-mytab"><rect x="4" y="4" width="40" height="40" rx="10"/></clipPath><image href="https://mytab.uk/apple-touch-icon.png" x="4" y="4" width="40" height="40" clip-path="url(#c-mytab)"/><rect x="4.5" y="4.5" width="39" height="39" rx="9.5" fill="none" stroke="#808080" stroke-opacity="0.45"/></svg></a>
+<a href="https://intervalflow.com/" title="Interval Flow"><svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interval Flow"><clipPath id="c-iflow"><rect x="4" y="4" width="40" height="40" rx="10"/></clipPath><image href="https://intervalflow.com/favicon.ico" x="4" y="4" width="40" height="40" clip-path="url(#c-iflow)"/><rect x="4.5" y="4.5" width="39" height="39" rx="9.5" fill="none" stroke="#808080" stroke-opacity="0.45"/></svg></a>
+<a href="https://passport.dance/" title="Passport.Dance"><svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Passport.Dance"><clipPath id="c-pdance"><rect x="4" y="4" width="40" height="40" rx="10"/></clipPath><image href="https://passport.dance/apple-touch-icon.png" x="4" y="4" width="40" height="40" clip-path="url(#c-pdance)"/><rect x="4.5" y="4.5" width="39" height="39" rx="9.5" fill="none" stroke="#808080" stroke-opacity="0.45"/></svg></a>
+<a href="https://wcs.london" title="West Coast Swing London"><svg width="48" height="48" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="West Coast Swing London"><clipPath id="c-wcs"><rect x="4" y="4" width="40" height="40" rx="10"/></clipPath><image href="https://wcs.london/apple-touch-icon.png" x="4" y="4" width="40" height="40" clip-path="url(#c-wcs)"/><rect x="4.5" y="4.5" width="39" height="39" rx="9.5" fill="none" stroke="#808080" stroke-opacity="0.45"/></svg></a>
+</center>
+
+<br>
+
+<center>
+  <a href="https://mentorlion.com/u/vaarnan"><svg width="276" height="46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Book a mentoring session"><rect width="276" height="46" rx="23" fill="#03bafc"/><text x="138" y="29" text-anchor="middle" font-family="Lucida Grande, Lucida Sans Unicode, Lucida Sans, Geneva, Verdana, sans-serif" font-size="16" font-weight="bold" fill="#001016">Book a mentoring session</text></svg></a>
+</center>
+
+<center><small>1:1 mentoring, career advice and CV reviews on MentorLion</small></center>
+
+<br>
+
+<center>
+  <a href="https://twitter.com/vaarnan">twitter</a> &middot; <a href="https://linkedin.com/in/vaarnan">linkedin</a> &middot; <a href="https://github.com/vellvisher">github</a> &middot; <a href="https://instagram.com/vaarnan">instagram</a>
+</center>
 
 <!-- <center><a href="https://github.com/sponsors/vellvisher">sponsor this blog</a></center> -->
