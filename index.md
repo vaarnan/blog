@@ -1203,4 +1203,4 @@ I think So-Young's talk was a fitting conclusion to today's session about "Trigg
   <a href="https://twitter.com/vaarnan">twitter</a> &middot; <a href="https://linkedin.com/in/vaarnan">linkedin</a> &middot; <a href="https://github.com/vellvisher">github</a> &middot; <a href="https://instagram.com/vaarnan">instagram</a>
 </center>
 
-<!-- <center><a href="https://github.com/sponsors/vellvisher">sponsor this blog</a></center> -->
+<center><a href="https://github.com/sponsors/vellvisher"><img alt="" width="16" height="16" src="https://vaarnan.com/img/sponsor-heart.svg"/> sponsor this blog</a></center>
