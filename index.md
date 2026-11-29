@@ -3,15 +3,15 @@
 id: bold-answers
 ---
 
-One of my side hustles is coaching and interviewing EMs and SWEs (FAANG / OpenAI / Anthropic), and I keep meeting the same failure mode: the six minute answer.
+One of my side hustles is coaching and interviewing EMs and SWEs (FAANG / OpenAI / Anthropic), and I keep meeting the same failure mode: the six-minute answer.
 
 The answers have a few notable flaws:
 
-+ high-context but low relevance to interview signals
-+ unclear individual role: candidates are often shy to claim credit and instead keep it narrative/procedural
-+ weak ending without clear signposting of the impact
+-   high-context but low relevance to interview signals
+-   unclear individual role: candidates are often shy about claiming credit and instead keep it narrative/procedural
+-   weak ending without clear signposting of the impact
 
-This never sits well with me because the candidate has genuinely done the work - led the migration, saved the quarter, talked the team off the ledge, etc. But they start the story in 2019, describe the legacy service, its pitfalls, the leadership churn, team churn, x-fn challenges..... and somewhere around minute five the actual signal arrives - long after the interviewer has lost focus on why were we talking about this in the first place.
+This never sits well with me because the candidate has genuinely done the work - led the migration, saved the quarter, talked the team off the ledge, etc. But they start the story in 2019, describe the legacy service, its pitfalls, the leadership churn, team churn, x-fn challenges… and somewhere around minute five the actual signal arrives - long after the interviewer has lost track of why we were talking about this in the first place.
 
 Seniority makes this worse, not better. You have more context, so you have more to lose from cutting it.
 
@@ -20,15 +20,19 @@ Over the course of 100+ candidates, I have made yet-another structure, the **BOL
 -   **B - Bottom-line** (15-30s): one-sentence headline summarising the scope and the result.
 -   **O - Obstacle** (30-60s): the core tension - why this mattered, the competing priorities, and what was at stake.
 -   **L - Leadership** (60-90s): the specific decisions, 1:1s and trade-offs *you* drove.
--   **D - Delta** (30s): the measurable change - quantified business impact plus any lasting process or cross-org trust you built.
+-   **D - Delta** (20-30s): the measurable change - quantified business impact plus any lasting process or cross-org trust you built.
 
-Here is the same answer in my head, BOLDly, to "tell me about a hard trade-off you made":
+![](https://vaarnan.com/img/bold-r-framework.svg)
 
-> **B:** "I cut my team's on-call paging by 70% in a quarter, and it cost us three weeks of feature work that I had to go and buy from my director."
+*The whole thing on one clock. Ignore the R for now - that is the next level, at the end of this post.*
+
+Here is an answer in my head, BOLDly, to "tell me about a hard trade-off you made":
+
+> **B:** "I cut my team's on-call paging by 70% in a quarter, and it cost us three weeks of feature work that I had to get from my director."
 >
 > **O:** "Team of nine, ~40 pages a week, two of my strongest engineers quietly interviewing elsewhere, and a partner integration with a date already announced. Fixing reliability meant missing the date; keeping the date meant losing the people."
 >
-> **L:** "I used my 1:1s to find out what actually hurt - it wasn't the volume, it was the 3am pages that no one could action. I pulled the data and found five alerts caused 80% of them. I took product a scope cut instead of a slip: ship two of the three partner features, spend three weeks on reliability. I made one of the wobbly engineers the reliability lead, because she wanted scope and I wanted her to stay. We ran a weekly paging review that I chaired myself so it didn't quietly die."
+> **L:** "I used my 1:1s to find out what actually hurt - it wasn't the volume, it was the 3am pages that no one could action. I pulled the data and found five alerts caused 80% of them. I cut scope instead of a deadline slip: ship two of the three partner features, spend three weeks on reliability. I made one of the engineers the reliability lead, because she wanted scope and I wanted her to stay. We ran a weekly paging review that I chaired myself so it didn't quietly die."
 >
 > **D:** "Paging went 40 a week to 11. Both engineers are still there, one is now a tech lead. The partner launch slipped by a week, not a quarter. The paging review got picked up by the other two teams in the org and is still running."
 
@@ -36,16 +40,22 @@ Three minutes. The interviewer knows what you did, why it was hard, what *you* d
 
 Two things I say every time:
 
--   **Bottom-line not summary.** Most other frameworks start with the S (STAR, SBAR, SOAR) and candidates often spend too much time summaryzing way too much. I flipped it to bottom-line/head-line deliberately.
+-   **Bottom-line, not summary.** Most other frameworks start with the S (STAR, SBAR, SOAR) and candidates often spend way too much time summarising. I flipped it to bottom-line/head-line deliberately.
 -   **Most people never land the Delta.** They narrate the struggle beautifully and then trail off. No number, no "and it is still running". That is the part that turns a nice story into evidence.
 
-BOLD is a tool like anything else. Write out your six best stories this way, then say them to a timer - you will find out that you are spending too much time in the beginning, and too little time at the end. Give this framework to AI with your answer and get it to critique you. Or setup some time with me (mentor lion.com/u/vaarnan hyperlink.
+BOLD is a tool like anything else. Write out your six best stories this way, then say them to a timer - you will find out that you are spending too much time at the beginning, and too little time at the end. Give this framework to an AI along with your answer and get it to critique you. Or set up some time with me on [MentorLion](https://mentorlion.com/u/vaarnan).
 
 Good luck for your next loop! Be BOLD, be brief, be heard.
 
-Italics - if you have mastered BOLD, use the next level of the BOLD structure, BOLD-R, where we add reflection
+*If you have mastered BOLD, use the next level of the BOLD structure, BOLD-R, where we add reflection:*
 
-R – Reflection (15–20s): What you learned, what you'd do differently, or the systemic process you put in place to prevent it from happening again.
+*R - Reflection (15-20s): what you learned, what you'd do differently, or the systemic process you put in place to prevent it from happening again.*
+
+> **R:** "I shouldn't have let the team get that close to burnout before intervening. We lacked regular visibility into on-call health, which is why I turned the weekly paging review into a permanent org-wide operating rhythm."
+
+![](https://vaarnan.com/img/bold-r-framework-example.svg)
+
+*The same story, end to end, with the R landed.*
 
 *Comments on [Twitter](https://twitter.com/vaarnan)*
 
