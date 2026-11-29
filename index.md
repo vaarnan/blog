@@ -1,9 +1,13 @@
-# \[2026-11-29 Sun\] Answer BOLD To Be *Heard*…
+# \[2026-11-29 Sun\] Answer BOLD To Be Heard…
 ---
 id: bold-answers
 ---
 
-One of my side hustles is coaching and interviewing EMs and SWEs (FAANG / OpenAI / Anthropic), and I keep meeting the same failure mode: the six-minute answer.
+**B:** BOLD is a 3-minute answer structure - **B**ottom-line, **O**bstacle, **L**eadership, **D**elta - that I now give to every EM and senior engineer I coach. The rest of this post is the O, the L and the D 😊
+
+## The seven-minute answer
+
+One of my side hustles is coaching and interviewing EMs and SWEs (FAANG / OpenAI / Anthropic), and I keep meeting the same failure mode: the seven-minute answer.
 
 The answers have a few notable flaws:
 
@@ -15,6 +19,8 @@ This never sits well with me because the candidate has genuinely done the work -
 
 Seniority makes this worse, not better. You have more context, so you have more to lose from cutting it.
 
+## The BOLD structure
+
 Over the course of 100+ candidates, I have made yet-another structure, the **BOLD** structure to keep answers under 3 minutes:
 
 -   **B - Bottom-line** (15-30s): one-sentence headline summarising the scope and the result.
@@ -22,9 +28,11 @@ Over the course of 100+ candidates, I have made yet-another structure, the **BOL
 -   **L - Leadership** (60-90s): the specific decisions, 1:1s and trade-offs *you* drove.
 -   **D - Delta** (20-30s): the measurable change - quantified business impact plus any lasting process or cross-org trust you built.
 
-![](https://vaarnan.com/img/bold-r-framework.svg)
+[![The BOLD-R framework: a 3-minute pacing guide across Bottom-line, Obstacle, Leadership, Delta and Reflection](https://vaarnan.com/img/bold-r-framework.png)](https://vaarnan.com/img/bold-r-framework.png)
 
-*The whole thing on one clock. Ignore the R for now - that is the next level, at the end of this post.*
+*The whole thing on one clock - tap it to open full size. Ignore the R for now, that is the next level at the end of this post.*
+
+## What it sounds like
 
 Here is an answer in my head, BOLDly, to "tell me about a hard trade-off you made":
 
@@ -38,14 +46,36 @@ Here is an answer in my head, BOLDly, to "tell me about a hard trade-off you mad
 
 Three minutes. The interviewer knows what you did, why it was hard, what *you* decided, and what changed.
 
-Two things I say every time:
+## Two things I say every time
 
 -   **Bottom-line, not summary.** Most other frameworks start with the S (STAR, SBAR, SOAR) and candidates often spend way too much time summarising. I flipped it to bottom-line/head-line deliberately.
 -   **Most people never land the Delta.** They narrate the struggle beautifully and then trail off. No number, no "and it is still running". That is the part that turns a nice story into evidence.
 
-BOLD is a tool like anything else. Write out your six best stories this way, then say them to a timer - you will find out that you are spending too much time at the beginning, and too little time at the end. Give this framework to an AI along with your answer and get it to critique you. Or set up some time with me on [MentorLion](https://mentorlion.com/u/vaarnan).
+## Try it on your own stories
+
+BOLD is a tool like anything else. Write out your six best stories this way, then say them to a timer - you will find out that you are spending too much time at the beginning, and too little time at the end.
+
+Then hand it to an AI and let it be the tired interviewer. This is the prompt I give people:
+
+```
+Score my answer against BOLD:
+  B - Bottom-line (15-30s): one-sentence headline, scope + result
+  O - Obstacle (30-60s): the tension, competing priorities, what was at stake
+  L - Leadership (60-90s): the decisions, 1:1s and trade-offs I personally drove
+  D - Delta (20-30s): quantified impact, plus what lasted afterwards
+
+Tell me which section is bloated, which one is missing, and read back
+the 20-second bottom-line I should have opened with. Be blunt.
+
+Question: <the interview question>
+My answer: <paste your answer>
+```
+
+Or set up some time with me on [MentorLion](https://mentorlion.com/u/vaarnan) and I will be the blunt one.
 
 Good luck for your next loop! Be BOLD, be brief, be heard.
+
+## Bonus: BOLD-R
 
 *If you have mastered BOLD, use the next level of the BOLD structure, BOLD-R, where we add reflection:*
 
@@ -53,11 +83,11 @@ Good luck for your next loop! Be BOLD, be brief, be heard.
 
 > **R:** "I shouldn't have let the team get that close to burnout before intervening. We lacked regular visibility into on-call health, which is why I turned the weekly paging review into a permanent org-wide operating rhythm."
 
-![](https://vaarnan.com/img/bold-r-framework-example.svg)
+[![The on-call paging case study worked through the BOLD-R framework, section by section](https://vaarnan.com/img/bold-r-framework-example.png)](https://vaarnan.com/img/bold-r-framework-example.png)
 
-*The same story, end to end, with the R landed.*
+*The same story, end to end, with the R landed - tap it to open full size.*
 
-*Comments on [Twitter](https://twitter.com/vaarnan)*
+*Comments on [Twitter](https://twitter.com/vaarnan) or [LinkedIn](https://linkedin.com/in/vaarnan)*
 
 # \[2024-05-04 Sat\] Review Code To Go *Further*…
 ---
